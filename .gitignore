@@ -1,0 +1,13 @@
+.maestri/
+.obsidian/
+.DS_Store
+Thumbs.db
+.env*
+*.pem
+*.key
+06 - Conhecimento/01 - Fontes Originais/**
+02 - Clientes/*
+!02 - Clientes/Modelo de Cliente.md
+09 - Dados e Métricas/01 - Entradas Originais/
+08 - Assets/Gerados/
+08 - Assets/Clientes/*/
